@@ -1,0 +1,21 @@
+
+CARDIAC ARRHYTHMIA DETECTION PROJECT - KEY ACHIEVEMENTS
+
+✅ Developed hybrid CNN-BiLSTM-Transformer architecture for ECG classification
+✅ Achieved 94.56% accuracy on MIT-BIH dataset (109K+ samples)
+✅ Detected life-threatening PVCs with 94.56% recall
+✅ Outperformed 5 baseline models (RNN, LSTM, GRU, CNN, Transformer)
+✅ Handled severe class imbalance (83% majority class) using weighted loss
+✅ Created attention visualizations for model explainability
+
+TECHNICAL STACK:
+- TensorFlow/Keras for deep learning
+- CNN for morphological feature extraction
+- BiLSTM for temporal sequence modeling  
+- Transformer attention for explainability
+- Scikit-learn for metrics and preprocessing
+
+IMPACT:
+- Model addresses arrhythmia responsible for ~300K deaths/year in US
+- Real-time classification potential for clinical deployment
+- Explainable AI approach suitable for medical applications

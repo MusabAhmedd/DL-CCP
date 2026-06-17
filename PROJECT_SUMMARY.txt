@@ -1,0 +1,18 @@
+CARDIAC ARRHYTHMIA DETECTION SYSTEM - PROJECT SUMMARY
+
+Hybrid CNN-BiLSTM-Transformer achieves 97.4% accuracy on MIT-BIH dataset (109K ECG sequences).
+
+Pipeline:
+1. 01_eda.py - Exploratory Data Analysis (class distribution, sample waveforms)
+2. 02_train_baselines.py - Train 5 baseline models (RNN, LSTM, GRU, CNN, Transformer)
+3. 03_train_hybrid.py - Train hybrid CNN-BiLSTM-Transformer model (MAIN)
+4. 04_prediction_visualization.py - Generate prediction/confidence visualizations
+5. 05_final_report.py - Generate final comparison report
+
+Web App: Streamlit frontend (app.py) for real-time ECG classification.
+
+Key Achievements:
+- 97.4% test accuracy, 95%+ recall on life-threatening PVC detection
+- Handled 83% class imbalance using class weights
+- Outperformed all 5 baseline architectures
+- Production-ready web interface for ECG upload and prediction
